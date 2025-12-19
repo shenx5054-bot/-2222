@@ -1,0 +1,8 @@
+
+{
+  "name": "Grand Luxury Interactive Christmas Tree",
+  "description": "A high-fidelity 3D interactive Christmas tree with dual-state transformation (Chaos vs Formed), driven by AI hand gesture recognition. Features emerald and gold luxury aesthetics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
